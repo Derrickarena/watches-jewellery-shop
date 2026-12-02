@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aurelia &amp; Co — Watches and fine jewellery</title>
+<meta name="description" content="Timeless watches and handcrafted jewellery for every day and every occasion.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..700&family=Jost:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="logo">Aurelia <span>&amp;</span> Co</a>
+    <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+    <nav class="nav-links">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="#about">About</a>
+    </nav>
+    <button class="cart-btn" data-cart-open aria-label="Open cart">
+      Cart <span class="badge" data-cart-count>0</span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>Made to be worn every day, kept for life.</h1>
+        <p class="lead">Automatic watches, gold rings and hand-finished chains from independent makers.</p>
+        <div class="hero-actions">
+          <a href="shop.html" class="btn">Shop the collection</a>
+          <a href="#featured" class="btn btn-ghost">See bestsellers</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="watch">
+          <div class="strap strap-top"></div>
+          <div class="strap strap-bottom"></div>
+          <div class="case">
+            <div class="crown"></div>
+            <div class="dial">
+              <div class="marks">
+                <i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i>
+                <i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i>
+                <i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i>
+              </div>
+              <div class="dial-brand">Aurelia<small>Automatic</small></div>
+              <div class="hand hand-h"></div>
+              <div class="hand hand-m"></div>
+              <div class="hand hand-s"></div>
+              <div class="pin"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="perks">
+    <div class="container perks-grid">
+      <div><strong>Free insured shipping</strong><span>On orders over $150</span></div>
+      <div><strong>2-year warranty</strong><span>On every watch</span></div>
+      <div><strong>Gift ready</strong><span>Boxed with a handwritten card</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="featured">
+    <div class="container">
+      <div class="section-head">
+        <h2>Bestsellers</h2>
+        <a href="shop.html" class="link">View all →</a>
+      </div>
+      <div class="grid" id="featured-grid"></div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>Shop by collection</h2>
+      </div>
+      <div class="category-grid" id="category-grid"></div>
+    </div>
+  </section>
+
+  <section class="section section-dark" id="about">
+    <div class="container about">
+      <h2>About us</h2>
+      <p>Aurelia &amp; Co began with one belief: the pieces you wear every day should be beautiful, reliable and personal. We work with skilled watchmakers and goldsmiths to bring you designs that are honest, elegant and built to last.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; <span id="year"></span> Aurelia &amp; Co. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Cart drawer -->
+<div class="overlay" data-cart-close></div>
+<aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping cart">
+  <div class="cart-head">
+    <h2>Your cart</h2>
+    <button class="icon-btn" data-cart-close aria-label="Close cart">✕</button>
+  </div>
+  <ul class="cart-items" id="cart-items"></ul>
+  <div class="cart-foot">
+    <div class="cart-total"><span>Total</span><strong id="cart-total">$0.00</strong></div>
+    <button class="btn btn-block" data-checkout>Checkout</button>
+  </div>
+</aside>
+
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>
