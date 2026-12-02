@@ -1,7 +1,7 @@
 // Product catalogue. To use real photos, add an `image` path to any product,
 // e.g. image: "images/watch.jpg" — otherwise a coloured placeholder is shown.
 const PRODUCTS = [
-  { id: 1,  name: "Classic Steel Chronograph", category: "Watches", price: 320, image: "images/steel-chronograph.jpg", hue: 215, featured: true,  description: "40mm steel case, sapphire glass, water resistant to 50m." },
+  { id: 1,  name: "Classic Steel Chronograph", category: "Watches", price: 320, image: "images/Steel-chronograph.jpg", hue: 215, featured: true,  description: "40mm steel case, sapphire glass, water resistant to 50m." },
   { id: 2,  name: "Rose Gold Dress Watch",     category: "Watches", price: 410, image: "images/Gold-Dress-watch.jpg", hue: 12,  featured: false, description: "Slim 36mm case with a leather strap and champagne dial." },
   { id: 3,  name: "Diver Automatic",           category: "Watches", price: 560, image: "images/Diver-watch.jpg", hue: 195, featured: true,  description: "Self-winding movement, ceramic bezel, 200m water resistance." },
   { id: 4,  name: "Minimalist Mesh Watch",     category: "Watches", price: 185, image: "images/Mesh-watch.jpg", hue: 40,  featured: false, description: "Ultra-thin face on an adjustable steel mesh bracelet." },
