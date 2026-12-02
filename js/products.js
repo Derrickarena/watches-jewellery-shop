@@ -12,7 +12,7 @@ const PRODUCTS = [
   { id: 9,  name: "Layered Chain Necklace",    category: "Necklaces", price: 98,  image: "images/Layered-chain-necklace.jpg", hue: 50,  featured: false, description: "Two delicate chains with an adjustable clasp." },
   { id: 10, name: "Initial Charm Necklace",    category: "Necklaces", price: 75,  image: "images/Layered-necklace.jpg", hue: 20,  featured: false, description: "Personal gold charm on a fine 40cm chain." },
   { id: 11, name: "Emerald Drop Necklace",     category: "Necklaces", price: 260, image: "images/Emerald-necklace.jpg", hue: 150, featured: false, description: "Green stone pendant set in sterling silver." },
-  { id: 12, name: "Gold Link Bracelet",        category: "Bracelets", price: 135, image: "images/link-bracelet.jpg", hue: 48,  featured: true, description: "Chunky curb links with a secure lobster clasp." },
+  { id: 12, name: "Gold Link Bracelet",        category: "Bracelets", price: 135, image: "images/Link-bracelet.jpg", hue: 48,  featured: true, description: "Chunky curb links with a secure lobster clasp." },
   { id: 13, name: "Beaded Charm Bracelet",     category: "Bracelets", price: 68,  image: "images/Beaded-bracelet.jpg", hue: 300, featured: false, description: "Hand-strung beads with a gold charm detail." },
   { id: 14, name: "Silver Tennis Bracelet",    category: "Bracelets", price: 230, image: "images/Tennis-bracelet.jpg", hue: 210, featured: false, description: "Sparkling stones set along a flexible silver band." },
 ];
